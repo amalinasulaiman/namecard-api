@@ -1,0 +1,13 @@
+name: namecard
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - fastapi>=0.115
+      - uvicorn[standard]>=0.32
+      - python-multipart>=0.0.12
+      - sqlmodel>=0.0.22
+      - pillow>=11
+      - ollama>=0.4
